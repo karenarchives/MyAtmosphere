@@ -90,8 +90,8 @@ Developed by **MatrixTM26** — **Emperor Security Research**, for ethical offen
 
 ## Contact
 
-[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:karenarchivesmail@gmail.com)
 
 ## Credits
 
-Based on [Atmosphere](https://github.com/MatrixTM26/Atmosphere) by MatrixTM26, licensed under AGPL-3.0.
+Based on [Atmosphere](https://github.com/karenarchives/MyAtmosphere) by MatrixTM26, licensed under AGPL-3.0.
